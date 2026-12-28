@@ -10,12 +10,9 @@
 
 ---
 
-### 🚀 En ce moment
+### 🚀 Projets perso
 
 - 🎬 **[raccord](https://github.com/Ven0os/raccord)** : un logiciel de montage vidéo écrit en **Rust**
-- 🟢 **[slimechronicle](https://github.com/Ven0os/slimechronicle)** : un jeu en **TypeScript**
-- 📚 **[onyxium-wiki](https://github.com/Ven0os/onyxium-wiki)** : un wiki communautaire
-- 🎮 À côté : jeux Roblox, mods Minecraft et modélisation 3D sous Blender
 
 ### 🛠️ Stack
 
